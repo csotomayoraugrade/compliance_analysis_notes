@@ -1,0 +1,3482 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Building Code Analysis Report</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="general_code_information">
+      <div>
+        <h2>GENERAL CODE INFORMATION</h2>
+
+        <p><strong>BUILDING:</strong> &lt;PROJECT TITLE&gt;</p>
+
+        <h3>Adopted Codes:</h3>
+        <ul>
+          <li>
+            {year} International Building Code [as amended by &lt;Insert
+            jurisdiction&gt;]
+          </li>
+          <li>
+            {year} International Existing Building Code [as amended by
+            &lt;Insert jurisdiction&gt;]
+          </li>
+          <li>
+            {year} International Fire Code [as amended by &lt;Insert
+            jurisdiction&gt;]
+          </li>
+          <li>
+            {year} International Mechanical Code [as amended by &lt;Insert
+            jurisdiction&gt;]
+          </li>
+          <li>
+            {year} International Energy Conservation Code [as amended by
+            &lt;Insert jurisdiction&gt;]
+          </li>
+          <li>
+            {year} International Plumbing Code [as amended by &lt;Insert
+            jurisdiction&gt;]
+          </li>
+          <li>
+            {year} Uniform Plumbing Code [as amended by &lt;Insert
+            jurisdiction&gt;]
+          </li>
+          <li>
+            {year} International Fuel Gas Code [as amended by &lt;Insert
+            jurisdiction&gt;]
+          </li>
+          <li>
+            {year} National Electrical Code (NFPA 70) [as amended by &lt;Insert
+            jurisdiction&gt;]
+          </li>
+        </ul>
+
+        <p class="instruction">
+          Delete line below if there are no code modifications, waivers,
+          reports, or other stipulations by the jurisdiction applicable to the
+          project.
+        </p>
+
+        <p>
+          <strong>Reference Documents:</strong> &lt;Insert complete title,
+          reference number, and date as applicable&gt;
+        </p>
+
+        <p>
+          <strong>Type of Construction:</strong> [IA] [IB] [IIA] [IIB] [IIIA]
+          [IIIB] [IV] [VA] [VB]
+        </p>
+
+        <p>
+          <strong>Fire Sprinklered Throughout:</strong>
+          [No] [Yes, NFPA 13-&lt;Edition&gt; per Section 903.3.1.1] [Yes, NFPA
+          13R-&lt;Edition&gt; per Section 903.3.1.2] [Yes, NFPA
+          13D-&lt;Edition&gt; per Section 903.3.1.3]
+        </p>
+
+        <p>
+          <strong>Basement:</strong> [None] [1 Level] [2 Levels] [&lt;Number&gt;
+          Levels]
+        </p>
+
+        <p><strong>Hazardous Materials:</strong> [None]</p>
+
+        <p lass="instruction">
+          Copy and paste below for each chemical used and/or stored in the
+          project. Delete if no hazardous materials.
+        </p>
+
+        <p>&lt;Chemical name&gt;: &lt;Quantity&gt;</p>
+
+        <p><strong>Flood Hazard Area:</strong> [Yes] [No]</p>
+
+        <p class="instruction">Delete below if “No” is retained above.</p>
+
+        <p><strong>Design Flood Elevation:</strong> &lt;Elevation&gt; ft.</p>
+
+        <p><strong>Climate Zone:</strong> &lt;Zone&gt;</p>
+
+        <h3>Occupancy Classification[s]:</h3>
+        <p>
+          [&lt;Occupancy&gt;, &lt;Description&gt;] [Separated] [Nonseparated]
+          [Combination of separated and nonseparated occupancies]
+        </p>
+
+        <p class="instruction">
+          Copy and paste below for each occupancy group in the project.
+        </p>
+
+        <p>&lt;Occupancy&gt;: &lt;Description&gt;</p>
+      </div>
+    </div>
+
+    <div id="special_requirements">
+      <div>
+        <h2>SPECIAL REQUIREMENTS</h2>
+
+        <p class="instruction">
+          Retain only those special requirements that are applicable to the
+          project. If no special requirements on the project, delete entire
+          section. Not all special requirements are listed below. Some special
+          requirements are located in other applicable sections. Review the IBC
+          for any other special requirements applicable to the project and
+          include within this section.
+        </p>
+
+        <h3>[Covered] [and] [Open] Mall Buildings:</h3>
+
+        <p class="instruction">
+          Delete paragraph below if project does not include an open mall.
+        </p>
+
+        <p>
+          <strong>Open Mall Perimeter Line:</strong> See Site Plan on Sheet
+          &lt;Insert sheet number&gt;
+        </p>
+        <p>
+          <strong>Gross Leasable Area (GLA):</strong> &lt;Number&gt; sq. ft.
+        </p>
+        <p><strong>Mall Area:</strong> &lt;Number&gt; sq. ft.</p>
+
+        <h3>High Rise Buildings:</h3>
+
+        <p>
+          <strong
+            >Height of Highest Occupied Floor above Lowest Fire Vehicle
+            Access:</strong
+          >
+          &lt;Number&gt; ft.
+        </p>
+        <p><strong>Additional Exit Stairway Required:</strong> [Yes] [No]</p>
+        <p>
+          <strong>Fire Service Access Elevators Required:</strong> [Yes] [No]
+        </p>
+        <p><strong>Elevator Designations:</strong> &lt;Designation&gt;</p>
+        <p>
+          <strong>Fire Command Center:</strong> Located in Room &lt;Number&gt;
+        </p>
+        <p>
+          <strong>Size of Room:</strong> &lt;Number&gt; sq. ft. ≥ 200 sq. ft.
+          per Section 911.1.3
+        </p>
+        <p>
+          <strong>Minimum Dimension:</strong> &lt;Number&gt; ft. ≥ 10 ft. per
+          Section 911.1.3
+        </p>
+        <p>
+          <strong>Emergency Responder Radio Coverage:</strong> See Sheet(s)
+          &lt;Insert sheet number&gt;
+        </p>
+
+        <h3>Atriums:</h3>
+
+        <p>
+          <strong>Exit Stairways in Atrium:</strong> &lt;Number&gt; exit
+          stairways in Atrium / &lt;Number&gt; exit stairways total in building
+          = &lt;Decimal number&gt; = &lt;Percent&gt;% ≤ 50% per Section 404.10
+        </p>
+
+        <div>
+          <h3>Parking Garages:</h3>
+
+          <h4>Open Parking Garage Openings</h4>
+
+          <table>
+            <thead>
+              <tr>
+                <th rowspan="2">Tier</th>
+                <th rowspan="2">Perimeter Length (ft.)</th>
+                <th rowspan="2">Perimeter Area (sq. ft.)</th>
+                <th rowspan="2">Required Opening Area (sq. ft.)<sup>a</sup></th>
+                <th colspan="5">Actual Open Areas (sq. ft.)</th>
+                <th rowspan="2">Percent of Perimeter Area</th>
+              </tr>
+              <tr>
+                <th>Side &lt;Insert&gt;</th>
+                <th>Side &lt;Insert&gt;</th>
+                <th>Side &lt;Insert&gt;</th>
+                <th>Side &lt;Insert&gt;</th>
+                <th>Total Area</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+              </tr>
+              <tr>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+              </tr>
+              <tr>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+                <td>&lt;Insert&gt;</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p><sup>a</sup> 20% of Perimeter Area.</p>
+        </div>
+
+        <h3>Stages:</h3>
+
+        <p><strong>Stage Area:</strong> &lt;Number&gt; sq. ft.</p>
+        <p><strong>Stage Height:</strong> &lt;Number&gt; ft.</p>
+      </div>
+    </div>
+
+    <div id="height_and_area">
+      <div>
+        <h2>HEIGHT AND AREA</h2>
+
+        <h3>Actual Floor Areas:</h3>
+        <p class="instruction">
+          Copy and paste below for each story in the project.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Story Number</th>
+              <th>Floor Area (sq.ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Number&gt;</td>
+              <td>&lt;Area&gt;</td>
+            </tr>
+            <tr>
+              <td>&lt;Number&gt;</td>
+              <td>&lt;Area&gt;</td>
+            </tr>
+            <tr>
+              <td>&lt;Number&gt;</td>
+              <td>&lt;Area&gt;</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Tabular Building Height:</h3>
+
+        <p><strong>Grade Plane Elevation:</strong></p>
+        <p class="instruction">
+          Copy and paste below for each point used to determine grade plane.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Location</th>
+              <th>Elevation (ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Location&gt;</td>
+              <td>&lt;Elevation&gt;</td>
+            </tr>
+            <tr>
+              <td>&lt;Location&gt;</td>
+              <td>&lt;Elevation&gt;</td>
+            </tr>
+            <tr>
+              <td>&lt;Location&gt;</td>
+              <td>&lt;Elevation&gt;</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h4>Allowable Height in Stories:</h4>
+        <p>
+          Using [nonsprinklered (“NS”)] [sprinklered (“S”)] [sprinklered
+          (“S13R”) where applicable and nonsprinklered (“NS”) for all others]
+          per Table 504.4.
+        </p>
+
+        <p class="instruction">
+          Copy and paste below for each occupancy group in the project. Retain
+          the “← Most Restrictive” option if the nonseparated occupancies method
+          is used and if the occupancy group is the most restrictive.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Allowable Stories</th>
+              <th>Unlimited</th>
+              <th>Most Restrictive</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Number&gt; stories</td>
+              <td>[Unlimited]</td>
+              <td>[← Most Restrictive]</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Number&gt; stories</td>
+              <td>[Unlimited]</td>
+              <td>[← Most Restrictive]</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Number&gt; stories</td>
+              <td>[Unlimited]</td>
+              <td>[← Most Restrictive]</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h4>Allowable Height in Feet:</h4>
+        <p>
+          Using [nonsprinklered (“NS”)] [sprinklered (“S”)] condition per Table
+          504.3.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Allowable Height (ft.)</th>
+              <th>Unlimited</th>
+              <th>Sprinkler Condition</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Number&gt; ft.</td>
+              <td>[Unlimited]</td>
+              <td>[NS] [S]</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Number&gt; ft.</td>
+              <td>[Unlimited]</td>
+              <td>[NS] [S]</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Number&gt; ft.</td>
+              <td>[Unlimited]</td>
+              <td>[NS] [S]</td>
+            </tr>
+          </tbody>
+        </table>
+        <h3>Actual Height:</h3>
+        <h4>Allowable Height in Feet:</h4>
+
+        <p class="instruction">
+          Retain below if building is not sprinklered per NFPA 13.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Actual Height (ft.)</th>
+              <th>Allowable Height (ft.)</th>
+              <th>Compliance Check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Feet Height&gt;</td>
+              <td>&lt;Allowable Feet Height&gt;</td>
+              <td>
+                &lt;Actual Feet Height&gt; ≤ &lt;Allowable Feet Height&gt; → OK
+              </td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Feet Height&gt;</td>
+              <td>&lt;Allowable Feet Height&gt;</td>
+              <td>
+                &lt;Actual Feet Height&gt; ≤ &lt;Allowable Feet Height&gt; → OK
+              </td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Feet Height&gt;</td>
+              <td>&lt;Allowable Feet Height&gt;</td>
+              <td>
+                &lt;Actual Feet Height&gt; ≤ &lt;Allowable Feet Height&gt; → OK
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Retain below if building is sprinklered per NFPA 13.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Actual Height (ft.)</th>
+              <th>Allowable Height (ft.)</th>
+              <th>Compliance Check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Feet Height&gt;</td>
+              <td>
+                60 ft. (Group R) and &lt;Allowable Feet Height&gt; (All Other
+                Occupancy Groups)
+              </td>
+              <td>&lt;Actual Feet Height&gt; ≤ limit → OK</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Feet Height&gt;</td>
+              <td>
+                60 ft. (Group R) and &lt;Allowable Feet Height&gt; (All Other
+                Occupancy Groups)
+              </td>
+              <td>&lt;Actual Feet Height&gt; ≤ limit → OK</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Feet Height&gt;</td>
+              <td>
+                60 ft. (Group R) and &lt;Allowable Feet Height&gt; (All Other
+                Occupancy Groups)
+              </td>
+              <td>&lt;Actual Feet Height&gt; ≤ limit → OK</td>
+            </tr>
+          </tbody>
+        </table>
+        <h4>Height in Stories:</h4>
+        <p class="instruction">
+          Copy and paste below for each occupancy group in the project.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Actual Number of Stories</th>
+              <th>Allowable Number of Stories</th>
+              <th>Compliance Check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Story Height&gt;</td>
+              <td>&lt;Allowable Story Height&gt;</td>
+              <td>
+                &lt;Actual Story Height&gt; ≤ &lt;Allowable Story Height&gt; →
+                OK
+              </td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Story Height&gt;</td>
+              <td>&lt;Allowable Story Height&gt;</td>
+              <td>
+                &lt;Actual Story Height&gt; ≤ &lt;Allowable Story Height&gt; →
+                OK
+              </td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>&lt;Actual Story Height&gt;</td>
+              <td>&lt;Allowable Story Height&gt;</td>
+              <td>
+                &lt;Actual Story Height&gt; ≤ &lt;Allowable Story Height&gt; →
+                OK
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          If the building is sprinklered, retain "and" and one of the following
+          options. The first option is for single-story buildings, the second is
+          for buildings with two or more stories above grade plane, and the
+          third is for buildings sprinklered using an NFPA 13R installed system.
+        </p>
+
+        <h3>Tabular Allowable Floor Area (At):</h3>
+        <p>
+          Using nonsprinklered (“NS”) [and] [sprinklered single-story (“S1”)]
+          [sprinklered multiple story (“SM”)] [sprinklered (“S13R”)]
+          condition(s) per Table 506.2.
+        </p>
+
+        <p class="instruction">
+          Copy and paste below for each occupancy group in the project. Retain
+          the “← Most Restrictive” option if the nonseparated occupancies method
+          is used and if the occupancy group is the most restrictive.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Sprinkler Condition</th>
+              <th>Allowable Area (sq.ft.)</th>
+              <th>Most Restrictive?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>NS (Nonsprinklered)</td>
+              <td>&lt;Number&gt; or Unlimited</td>
+              <td>[← Most Restrictive]</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>S1 (Sprinklered Single-Story)</td>
+              <td>&lt;Number&gt; or Unlimited</td>
+              <td>[← Most Restrictive]</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>SM (Sprinklered Multi-Story)</td>
+              <td>&lt;Number&gt; or Unlimited</td>
+              <td>[← Most Restrictive]</td>
+            </tr>
+            <tr>
+              <td>&lt;Occupancy&gt;</td>
+              <td>S13R (NFPA 13R Sprinklered)</td>
+              <td>&lt;Number&gt; or Unlimited</td>
+              <td>[← Most Restrictive]</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Allowable Area Increases:</h3>
+
+        <h4>Allowable Area (Aa) per Floor Calculation per Section 506.1:</h4>
+
+        <p>
+          <strong>Frontage Increase (If):</strong> [Section 506.3, Equation 5-5]
+          [0 (Not required)]
+        </p>
+
+        <p>
+          F = &lt;Open Frontage&gt; ft.<br />
+          P = &lt;Building Perimeter&gt; ft.<br />
+          W = &lt;Open Space Width&gt; ft.
+        </p>
+
+        <pre>
+    If = [F / P – 0.25] × W / 30
+    If = [&lt;Open Frontage&gt; / &lt;Building Perimeter&gt; – 0.25] × &lt;Open Space Width&gt; / 30
+    If = &lt;Frontage Increase&gt;
+    </pre
+        >
+
+        <h4>Weighted Average W (Equation 5-4):</h4>
+
+        <pre>
+        W = (L1 × w1 + L2 × w2 + L3 × w3 …) / F
+    </pre
+        >
+        <p class="instruction">
+          Replace “Designation” with identification marks used on drawings for
+          complex buildings or with compass directions for simple rectangular
+          buildings.
+        </p>
+
+        <p>&lt;Designation&gt;:</p>
+        <p>
+          L&lt;Number&gt; = &lt;Length&gt; ft.<br />w&lt;Number&gt; =
+          &lt;Width&gt; ft.
+        </p>
+
+        <p class="instruction">
+          Add numbers from above in calculation below (only three sets are
+          provided; insert more sets if needed).
+        </p>
+
+        <pre>
+    W = (&lt;Length&gt; × &lt;Width&gt; + &lt;Length&gt; × &lt;Width&gt; + &lt;Length&gt; × &lt;Width&gt;) / &lt;Open Frontage&gt;
+    </pre
+        >
+
+        <p class="instruction">
+          Retain the section below to determine allowable area for a single
+          story in multistory buildings; delete section below if the building is
+          a single-story building. In the line below, retain first option for
+          single-occupancy buildings and second option for mixed-occupancy
+          buildings.
+        </p>
+
+        <h3>Allowable Single-Story Area Calculation:</h3>
+        <p>Section [506.2.3] [506.2.4]</p>
+
+        <p class="instruction">
+          Equation 5-2 below is for single-occupancy, multistory buildings. Use
+          if Section 506.2.3 is selected above.
+        </p>
+
+        <pre>
+    Equation 5-2:
+    Aa = At + (NS × If) × Sa
+    </pre
+        >
+
+        <p class="instruction">
+          Equation 5-3 below is for mixed-occupancy, multistory buildings. Use
+          if Section 506.2.4 is selected above.
+        </p>
+
+        <pre>
+    Equation 5-3:
+    Aa = [At + (NS × If)]
+    </pre
+        >
+        <p class="instruction">
+          Retain the first options for NS and At values for single-occupancy or
+          nonseparated occupancies method. Retain the second options for
+          separated or combination of separated and nonseparated occupancies
+          methods. At is the “S1,” “SM,” or “S13R” value for the occupancy
+          group.
+        </p>
+
+        <p>
+          <strong>At</strong> = &lt;Tabular Area&gt; sq.ft.<br />
+          <strong>NS</strong> = &lt;Tabular Area&gt; sq.ft.<br />
+          <strong>If</strong> = &lt;Frontage Increase&gt;<br />
+        </p>
+
+        <p class="instruction">
+          Delete Sa below if building is mixed occupancy.
+        </p>
+
+        <p><strong>Sa</strong> = 1 story</p>
+
+        <h4>Single-OccupancyBuildings:Group [Occupancy]:</h4>
+        <pre>
+    At = &lt;Tabular Area&gt; sq.ft.
+    Aa = &lt;Tabular Area&gt; + (&lt;NS&gt; × &lt;Frontage Increase&gt;) × 1
+    Aa = &lt;Allowable Story Area&gt; ≥ &lt;Actual Story Area&gt; → OK
+    </pre
+        >
+
+        <p class="instruction">
+          Retain paragraph and subparagraphs below if the building is a
+          single-occupancy building.
+        </p>
+
+        <h4>Mixed, Nonseparated Occupancy Buildings:</h4>
+        <p class="instruction">
+          Retain paragraph and subparagraphs below if the building is a
+          mixed-occupancy building using the nonseparated occupancies method
+          only.
+        </p>
+
+        <pre>
+    At = &lt;Tabular Area&gt; sq.ft.
+    Aa = &lt;Tabular Area&gt; + (&lt;NS&gt; × &lt;Frontage Increase&gt;) × 1
+    Aa = &lt;Allowable Story Area&gt; ≥ &lt;Actual Story Area&gt; → OK
+    </pre
+        >
+
+        <p class="instruction">
+          Retain “Sum of Ratios for Mixed Occupancy” section below if the
+          building is a mixed-occupancy building using the separated occupancies
+          method or a combination of separated and nonseparated occupancies
+          methods.
+        </p>
+
+        <h4>Sum of Ratios for Mixed Occupancy:</h4>
+
+        <p class="instruction">
+          Copy and paste the calculations below for each occupancy group in the
+          project.
+        </p>
+
+        <pre>
+    Group &lt;Occupancy&gt;:
+    &lt;Actual Floor Area&gt; / &lt;Allowable Floor Area&gt; = &lt;Ratio&gt;
+    </pre
+        >
+
+        <p class="instruction">
+          Copy and paste the calculations below for each story in the project.
+        </p>
+
+        <pre>
+    Sum:
+    &lt;Ratio&gt; + &lt;Ratio&gt; = &lt;Sum of Ratios&gt; ≤ 1 → OK
+    </pre
+        >
+
+        <p class="instruction">
+          Add numbers from each occupancy group above in calculation below.
+          (Only two are provided; insert additional ratios when more than two
+          occupancy groups are within the story.)
+        </p>
+
+        <p class="instruction">
+          The first option below is for single-occupancy, one-story buildings;
+          the second is for mixed-occupancy, one-story buildings; the third is
+          for single-occupancy, multistory buildings; and the fourth is for
+          mixed-occupancy, multistory buildings.
+        </p>
+
+        <h3>Allowable Building Area Calculation:</h3>
+
+        <pre>
+    Equation 5-1: Aa = At + (NS × If)
+    Equation 5-2: Aa = At + (NS × If) × Sa
+    </pre
+        >
+
+        <p class="instruction">
+          Delete Sa below if using Equation 5-1 and the building is a
+          mixed-occupancy building using the separated occupancies method only.
+          Retain Sa below if using Equation 5-2 for single-occupancy buildings
+          or mixed-occupancy buildings using the nonseparated method only.
+        </p>
+
+        <p><strong>Sa</strong> = [2] [3] [4] stories</p>
+
+        <p class="instruction">
+          Retain section below and delete above for mixed-occupancy, multistory
+          buildings, where occupancies are separated or where a combination of
+          separated and nonseparated occupancies are used.
+        </p>
+
+        <h4>Total Building Area for Mixed-Occupancy, Multistory Buildings:</h4>
+
+        <p class="instruction">
+          Copy and paste the line below for each story in the project with the
+          sum of ratios for that story.
+        </p>
+
+        <pre>
+    &lt;Story&gt;: &lt;Sum of Ratios&gt;
+    </pre
+        >
+
+        <p class="instruction">
+          Add numbers from above in calculation below (only two are provided for
+          a two-story building; add ratios for stories if building is more than
+          two stories).
+        </p>
+
+        <pre>
+    &lt;Sum of Ratios&gt; + &lt;Sum of Ratios&gt; = &lt;Sum of Ratios for Building&gt; ≤ [2] [3] [4] → OK
+    </pre
+        >
+      </div>
+    </div>
+
+    <div id="fire_resistance">
+      <div>
+        <h2>FIRE RESISTANCE</h2>
+        <p class="instruction">
+          Instruction: Building elements that may require fire-resistance
+          ratings are listed below. Delete those that are not applicable to the
+          project. Each is provided with a table to provide the member or
+          opening designation used on the drawings, the assembly designation
+          (e.g., UL No., IBC Prescriptive Item No. per IBC Section 721,
+          calculated assembly per IBC Section 722, or other approved methods),
+          the fire-resistance rating (must be equal to or greater than the
+          minimum rating required), and the location in the drawings where the
+          detailed assembly is provided. Some tables will require that the
+          fire-resistance or fire protection rating also be identified.
+        </p>
+
+        <p>
+          <strong
+            >Fire-Resistance Rating Requirements for Building Elements:</strong
+          >
+          Table 601, based on Type [IA (Noncombustible)] [IB (Noncombustible)]
+          [IIA (Noncombustible)] [IIB (Noncombustible)] [IIIA (Combustible)]
+          [IIIB (Combustible)] [IV (Combustible)] [VA (Combustible)] [VB
+          (Combustible)].
+        </p>
+        <p>
+          <strong>Structural Frame:</strong> [Number]-hour minimum construction.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p><strong>Bearing Walls:</strong></p>
+        <p class="instruction">
+          Retain option below only if all exterior walls have a fire separation
+          distance greater than 10. If some exterior walls are 10 feet or less,
+          then indicate which walls require exposure from both sides and which
+          from the inside only in the “Remarks” column.
+        </p>
+
+        <p>
+          <strong>Exterior:</strong> [Number]-hour minimum construction. [All
+          exterior walls have a fire separation distance greater than 10 feet;
+          therefore, rating is for fire exposure from the inside only per IBC
+          Section 705.5.]
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p><strong>Interior:</strong> [Number]-hour minimum construction.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          <strong>Interior Nonbearing Walls:</strong> [Number]-hour minimum
+          construction, except as required per other requirements.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          <strong>Floor Construction:</strong> [Number]-hour minimum horizontal
+          assembly.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          <strong>Roof Construction:</strong> [Number]-hour minimum horizontal
+          assembly.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          <strong
+            >Fire-Resistance Rating Requirements for Exterior Walls Based on
+            Fire Separation Distance:</strong
+          >
+          Table 602.
+        </p>
+
+        <p class="instruction">
+          Copy and paste lines below for each occupancy group in the project.
+          Copy and paste “Location” paragraph within each occupancy group for
+          each exterior wall segment with a diﬀerent fire separation distance.
+        </p>
+
+        <p>
+          Group [Occupancy]: [Location]: Fire Separation Distance: [Number]
+          feet; Fire Rating: [Number] hour[s]
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">Delete below if no horizontal exits are used.</p>
+
+        <p><strong>Horizontal Exits:</strong> 2-hour fire barriers.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if no shafts, enclosed stairways and ramps, or building
+          is a single story with no basements. Hoistways for elevators are
+          considered shafts. Enclosures for interior exit access stairways also
+          conform to the requirements for shafts.
+        </p>
+
+        <p>
+          <strong>Shafts and Interior Exit Stairways and Ramps:</strong>
+          [1-hour fire barriers (penetrating less than 4 stories)] [2-hour fire
+          barriers (penetrating 4 stories or more)] [2-hour fire barriers
+          (penetrating horizontal assemblies of 2 hours or more)] [2-hour fire
+          barriers for smokeproof enclosures].
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if no exit passageways are required. Retain option if
+          interior exit stairways or ramps are extended by an exit passageway.
+        </p>
+
+        <p>
+          <strong>Exit Passageways:</strong> Fire barriers with fire-resistance
+          ratings per Section 1024 [and Section 1023].
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if not required to divide building into separate fire
+          areas.
+        </p>
+
+        <p>
+          <strong>Fire Areas:</strong> Fire barriers with fire-resistance
+          ratings per Table 707.3.10.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if allowable area is not based on separated occupancies.
+        </p>
+
+        <p>
+          <strong>Occupancy Separations:</strong> Fire barriers or horizontal
+          assemblies with fire-resistance ratings per Table 508.4.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">Delete below if no atriums.</p>
+
+        <p><strong>Atriums:</strong> 1-hour fire barriers per Section 404.6.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if separated control areas are not used for hazardous
+          materials.
+        </p>
+
+        <p>
+          <strong>Control Areas:</strong> Fire barriers with fire-resistance
+          ratings per Table 414.2.2.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if no incidental uses. If sprinkler system protection is
+          used in lieu of separation, delete the table and retain third option
+          regarding smoke partitions.
+        </p>
+
+        <p>
+          <strong>Incidental Uses:</strong> [Use sprinkler system protection in
+          lieu of separation] [Fire barriers with fire-resistance ratings] per
+          Table 509. [Provide smoke partition to control passage of smoke as
+          required by Section 509.4.2.] The following spaces are considered
+          incidental uses: [Room Name and number or other designation]
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          If no fire-resistance rating is required, delete the table.
+        </p>
+
+        <p>
+          <strong>Corridors:</strong> [1-hour fire partitions] [0.5-hour fire
+          partitions] [No fire-resistance rating required] per Table 1020.1.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if the project has no Group R occupancies.
+        </p>
+
+        <p>
+          <strong>[Sleeping Room] [and] [Dwelling Unit] Separations:</strong>
+          Fire-resistance per Section 420. Sound transmission per Section 1207.
+          Walls: [1] [0.5]-hour minimum fire partitions. Minimum STC of 50.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          <strong>Floor/Ceilings:</strong> [1] [0.5]-hour minimum horizontal
+          assemblies. Minimum STC of 50 and IIC of 50.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Assembly</th>
+              <th>Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Retain title and table below if there are special uses or conditions
+          that require fire-resistance-rated assemblies, such as areas of
+          refuge, elevator lobbies, etc.
+        </p>
+
+        <p>
+          <strong>Special Fire-Resistance-Rated Applications:</strong> For
+          Assembly Type: FB = Fire Barrier; FP = Fire Partition; SB = Smoke
+          Barrier.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Member</th>
+              <th>Special Application</th>
+              <th>Assembly Type</th>
+              <th>Assembly Designation</th>
+              <th>Fire-Resistance Rating</th>
+              <th>Drawing Location</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Designation]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          In item below, retain one or more of the types. If mixed opens are
+          provided, retain last option.
+        </p>
+
+        <p>
+          <strong>Exterior Wall Opening Protection:</strong> Table 705.8.
+          [Percentages are based on a sprinklered building.] [Calculations per
+          Section 705.8.4 are included where a mix of protected and unprotected
+          openings are provided.]
+        </p>
+
+        <p class="instruction">
+          If no openings are required to be protected, the table below can be
+          deleted.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Exterior Wall Rating</th>
+              <th>Opening</th>
+              <th>Fire-Protection Rating</th>
+              <th>Drawing Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2">[2][3] Hours</td>
+              <td>[Door Type]</td>
+              <td>1 1∕2 Hours</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>[Window Type]</td>
+              <td>1 1∕2 Hours</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td rowspan="2">1 Hour</td>
+              <td>[Door Type]</td>
+              <td>3∕4 Hour</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>[Window Type]</td>
+              <td>3∕4 Hour</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Copy and paste lines below for each story in the project. Copy and
+          paste “Location” paragraph within each story for each exterior wall
+          segment with a diﬀerent fire separation distance. Ensure drawings show
+          which openings are protected.
+        </p>
+
+        <ul>
+          <li>
+            [Story]:
+            <ul>
+              <li>
+                [Location]:
+                <ul>
+                  <li>Fire Separation Distance: [Number] feet</li>
+                  <li>Percentage Permitted (Unprotected): [Number]%</li>
+                  <li>Percentage Permitted (Protected): [Number]%</li>
+                  <li>Exterior Wall Area: [Number] sq. ft.</li>
+                  <li>
+                    Allowable Area (au) (% Unprotected × Ext. Wall Area):
+                    [Number] sq. ft.
+                  </li>
+                  <li>
+                    Allowable Area (ap) (% Protected × Ext. Wall Area): [Number]
+                    sq. ft.
+                  </li>
+                  <li>
+                    Actual Area (Au) (Unprotected): [Number] sq. ft. is less
+                    than or equal to [Allowable area] sq. ft., therefore, okay
+                  </li>
+                  <li>
+                    Actual Area (Ap) (Protected): [Number] sq. ft. is less than
+                    or equal to [Allowable area] sq. ft., therefore, okay
+                  </li>
+                  <li>
+                    Mixed Openings Calculation: Equation 7-2.
+                    <ul>
+                      <li>(Ap / ap) + (Au / au) is less than or equal to 1</li>
+                      <li>
+                        ([Number] sq. ft. / [Number] sq. ft.) + ([Number] sq.
+                        ft. / [Number] sq. ft.) = [Number] is less than or equal
+                        to 1, therefore, okay
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <p>
+          <strong>Interior Wall Opening Protection – Fire Doors:</strong> Table
+          716.5.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2">Door</th>
+              <th colspan="2">Assembly</th>
+              <th rowspan="2">Door Rating</th>
+              <th rowspan="2">Glazing Type</th>
+              <th rowspan="2">Glazing Label</th>
+              <th rowspan="2">Remarks</th>
+            </tr>
+            <tr>
+              <th>Type</th>
+              <th>Rating</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2"></td>
+              <td rowspan="2"></td>
+              <td rowspan="2"></td>
+              <td rowspan="2"></td>
+              <th scope="row">Vision Panel</th>
+              <td></td>
+              <td rowspan="2"></td>
+            </tr>
+            <tr>
+              <th scope="row">Transom/Sidelight</th>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>
+          <strong>Interior Wall Opening Protection – Fire Windows:</strong>
+          Table 716.6.
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2">Window</th>
+              <th colspan="2">Assembly</th>
+              <th rowspan="2">Window Rating</th>
+              <th rowspan="2">Glazing Label</th>
+              <th rowspan="2">Remarks</th>
+            </tr>
+            <tr>
+              <th>Type</th>
+              <th>Rating</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="means_of_egress">
+      <div>
+        <h2>MEANS OF EGRESS</h2>
+        <h3>Special Occupant Load Calculations:</h3>
+        <p><strong>Mall Occupant Load:</strong> Section 402.8.2.</p>
+        <ul>
+          <li>
+            Equation 4-1: OLF = (0.00007)(GLA)+25
+            <ul>
+              <li>OLF = (0.00007)([Number] sq. ft.)+25</li>
+              <li>
+                OLF = [Number] sq. ft. per occupant
+                <ul>
+                  <li>
+                    [; since OLF is less than 30, then OLF=30 sq. ft. per
+                    occupant per Section 402.8.2.2]
+                  </li>
+                  <li>
+                    [; since OLF is greater than 50, then OLF=50 sq. ft. per
+                    occupant per Section 402.8.2.2]
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <p>
+          <strong>Occupant Load:</strong> [Mall Area] sq. ft. / [OLF] sq. ft.
+          per occupant = [Number] occupants
+        </p>
+        <p><strong>Fixed Seating Occupant Loads:</strong> Section 1004.4</p>
+        <ul>
+          <li>
+            [Space Function]: Fixed seating with arms. One occupant per seat =
+            [Number] occupants
+          </li>
+          <li>
+            [Space Function]: Fixed seating with out arms. One occupant per 18
+            inches of seating length.
+            <ul>
+              <li>[Length] in./18in. = [Number] occupants</li>
+            </ul>
+          </li>
+          <li>
+            [Space Function]: Seating booths. One occupant per 24 inches of
+            seating length.
+            <ul>
+              <li>[Length]in./24in. = [Number] occupants</li>
+            </ul>
+          </li>
+        </ul>
+        <p class="instruction">
+          Instruction: Use sections titled “OccupantLoad” through “Exit Width”
+          for simple projects. Use tables in “Detailed Means of Egress” section
+          for complex projects.
+        </p>
+        <h3>Occupant Load: Section 1004</h3>
+        <p class="instruction">
+          Instruction: Copy and paste the lines below for each story in the
+          project.
+        </p>
+        <p><strong>[Story]:</strong></p>
+        <p class="instruction">
+          Instruction: Copy and paste the lines below for each space within the
+          above identified story.
+        </p>
+        <ul>
+          <li>
+            [Space Function]: [Floor area] sq. ft. / [Load factor] sq. ft. per
+            occupant = [Number] occupants
+          </li>
+          <li>
+            [Space Function]: [Mall Occupant Load][Fixed Seating Occupant Load]
+            = [Number] occupants
+          </li>
+          <li>
+            Total: [Number] occupants ([Number] exits required;[Number]
+            provided)
+          </li>
+          <li>
+            Travel Distance: [Number] ft. maximum less than or equal to [Number]
+            ft. per Table 1016.2
+            <ul>
+              <li>Location: [Description].</li>
+            </ul>
+          </li>
+          <li>
+            Common Path of Egress Travel: [Number] ft. maximum less than or
+            equal to [Number] ft. per Section 1014.3
+            <ul>
+              <li>Location: [Description].</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>Exit Width:</h3>
+        <p class="instruction">
+          Instruction: Copy and paste the lines below for each story in the
+          project.
+        </p>
+        <p><strong>[Story]:</strong></p>
+        <ul>
+          <li>
+            Stairs: [[Number] occupants × [0.2] [0.3]inch/occupant = [Number]
+            inches minimum less than or equal to [Number] inches provided][Not
+            Applicable]
+          </li>
+          <li>
+            Other: [Number] occupants × [0.15] [0.2]inch/occupant = [Number]
+            inches minimum less than or equal to [Number] inches provided
+          </li>
+        </ul>
+        <p class="instruction">
+          Instruction: Delete sections above and retain tables in “Detailed
+          Means of Egress” section below (Occupant Load and Egress Data by
+          Space, Separation of Exit/Exit Access Points, and Egress Width) for
+          complex projects or if egress by each space is required by the
+          building official. Delete tables if sections above are used for simple
+          projects.
+        </p>
+        <p class="instruction">
+          Instruction: Copy and paste the table below for each story in the
+          project. Add rows for each room located within the story.
+        </p>
+
+        <h3>Detailed Means of Egress:</h3>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Room No.</th>
+              <th>Floor</th>
+              <th>Area (sq. ft.)<sup>a</sup></th>
+              <th>Use<sup>b</sup></th>
+              <th>Area per Occupant (sq. ft.)<sup>a</sup></th>
+              <th>No. of Occupants</th>
+              <th>Add’l Occupants</th>
+              <th>Total Occupants<sup>c</sup></th>
+              <th>Exit/Exit Access Required<sup>d</sup></th>
+              <th>Exit/Exit Access Provided</th>
+              <th>Common Path of Travel (ft.)<sup>e</sup></th>
+              <th>Travel Distance (ft.)<sup>f</sup></th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <ol type="a">
+          <li>All areas are gross unless indicated other wise.</li>
+          <li>
+            Use number from list below (Ref. Table 1004.1.2):
+            <p class="instruction">
+              Instruction: Retain only those uses below that are applicable to
+              the project.
+            </p>
+
+            <ol>
+              <li>Accessory Storage Areas, Mechanical Equipment</li>
+              <li>Agricultural Building</li>
+              <li>Aircraft Hangars</li>
+              <li>Airport Terminal, Baggage Claim</li>
+              <li>Airport Terminal, Baggage Handling</li>
+              <li>Airport Terminal, Concourse</li>
+              <li>Airport Terminal, Waiting Areas</li>
+              <li>Assembly, Gaming Floors</li>
+              <li>Assembly, Exhibit Gallery and Museum</li>
+              <li>Assembly with Fixed Seats</li>
+              <li>Assembly without Fixed Seats, Concentrated</li>
+              <li>Assembly without Fixed Seats, Standing Space</li>
+              <li>Assembly without Fixed Seats, Unconcentrated</li>
+              <li>Bowling Centers, Lanes</li>
+              <li>Bowling Centers, Additional Areas</li>
+              <li>Business Areas</li>
+              <li>Courtrooms</li>
+              <li>Day Care</li>
+              <li>Dormitories</li>
+              <li>Educational, Classroom Area</li>
+              <li>Educational, Shops and Other Vocational Room Areas</li>
+              <li>Exercise Rooms</li>
+              <li>Group H-5 Fabrication and Manufacturing Areas</li>
+              <li>Industrial Areas</li>
+              <li>Institutional Areas, Inpatient Treatment Areas</li>
+              <li>Institutional Areas, Outpatient Areas</li>
+              <li>Institutional Areas, Sleeping Areas</li>
+              <li>Kitchens, Commercial</li>
+              <li>Library, Reading Rooms</li>
+              <li>Library, Stack Area</li>
+              <li>Locker Rooms</li>
+              <li>Mall Buildings (Covered and Open)</li>
+              <li>Mercantile</li>
+              <li>Mercantile, Storage, Stock, Shipping Areas</li>
+              <li>Parking Garages</li>
+              <li>Residential</li>
+              <li>Skating Rinks, Rink</li>
+              <li>Skating Rinks, Deck</li>
+              <li>Swimming Pools, Pool</li>
+              <li>Swimming Pools, Deck</li>
+              <li>Stages and Platforms</li>
+              <li>Warehouses</li>
+            </ol>
+          </li>
+          <li>See “Egress Width” table</li>
+          <li>
+            Where two or more exit or exit access doors are required, see
+            “Separation of Exit/Exit Access” table.
+          </li>
+          <li>
+            Maximum distance for common path of egress travel is per the
+            [sprinklered] / [non-sprinklered] values in Table 1006.2.1.
+          </li>
+          <li>
+            Maximum travel distance is per the [sprinklered] / [non-sprinklered]
+            values in Table 1017.2.
+          </li>
+        </ol>
+        <p class="instruction">
+          Instruction: In the table below, list only those spaces that are
+          required to have two or more exits or exit access doorways.
+        </p>
+
+        <h3>Separation of Exit/Exit Access Points</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Room / Space / Story</th>
+              <th>Overall Diagonal Measurement (ft.)</th>
+              <th>Exit Separation Distance (ft.)</th>
+              <th>Greater than [1/3] / [1/2] Overall Diagonal?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>Yes</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Egress Width</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Room / Space / Story</th>
+              <th>Number of Occupants</th>
+              <th>
+                Egress Width per Occupant (inches)<br /><small
+                  >(Section 1005.3)</small
+                >
+              </th>
+              <th>Required Width (inches)</th>
+              <th>Provided Width (inches)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td>[0.15][0.2](Door)</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td></td>
+              <td>[0.15][0.2](Other(a))</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td></td>
+              <td>[0.2][0.3](Stair)</td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <ol type="a">
+          <li>Includes corridors, exit passageways, and ramps.</li>
+        </ol>
+
+        <h3>Refuge Area Sizing:</h3>
+        <p class="instruction">
+          Instruction: See “Accessible Means of Egress” subsection for areas of
+          refuge. Retain applicable refuge area tables. If no refuge areas,
+          delete entire subsection.
+        </p>
+
+        <h4>Horizontal Exits: Section 1026.4.</h4>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Compartment Designation</th>
+              <th>Occupant Load</th>
+              <th>Refuge Area Sizing</th>
+              <th>Adjoining Compartment Designation</th>
+              <th>Total Net Area Required (sq. ft.)<sup>a</sup></th>
+              <th>Net Area Provided (sq. ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <ol type="a">
+          <li>
+            Calculated at 3 sq. ft. net per occupant of adjoining compartment.
+          </li>
+        </ol>
+        <h4>Group I-1, Condition2, Smoke Compartments: Section 420.4.1.</h4>
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2">Compartment<br />Designation</th>
+              <th colspan="2">Occupant Loads</th>
+              <th colspan="5">Refuge Area Sizing</th>
+            </tr>
+
+            <tr>
+              <th>Care<br />Recipients</th>
+              <th>Other<br />Occupants</th>
+              <th>Adjoining<br />Compartment<br />Designation<sup>a</sup></th>
+              <th>Area for Care Recipients (sq. ft.)b</th>
+              <th>Area for Other Occupants (sq. ft.)c</th>
+              <th>Total Area<br />Required<br />(sq. ft.)</th>
+              <th>Area<br />Provided<br />(sq. ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <ol type="a">
+          <li>Based on largest occupant load of adjoining compartments.</li>
+          <li>
+            Calculated at 15 sq. ft. per care recipient of adjoining
+            compartment.
+          </li>
+          <li>
+            Calculated at 6 sq. ft. per occupant of adjoining compartment.
+          </li>
+        </ol>
+
+        <h4>Group I-2 Smoke Compartments: Section 407.5.1.</h4>
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2">Compartment<br />Designation</th>
+              <th colspan="2">Occupant Loads</th>
+              <th colspan="5">Refuge Area Sizing</th>
+            </tr>
+
+            <tr>
+              <th>Bed-Confined Care Recipients</th>
+              <th>Other<br />Occupants</th>
+              <th>Adjoining<br />Compartment<br />Designation<sup>a</sup></th>
+              <th>Area for Bed-Confined Care Recipients (sq. ft.)b</th>
+              <th>Area for Other Occupants (sq. ft.)c</th>
+              <th>Total Area<br />Required<br />(sq. ft.)</th>
+              <th>Area<br />Provided<br />(sq. ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <ol type="a">
+          <li>Based on largest occupant load of adjoining compartments.</li>
+          <li>
+            Calculated at 30 sq. ft. per bed-confined care recipient of
+            adjoining compartment.
+          </li>
+          <li>
+            Calculated at 6 sq. ft. per occupant of adjoining compartment.
+          </li>
+        </ol>
+
+        <h4>Group I-3 Smoke Compartments: Section 408.6.1.</h4>
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2">Compartment<br />Designation</th>
+              <th rowspan="2">Occupant Load</th>
+              <th colspan="3">Refuge Area Sizing</th>
+            </tr>
+
+            <tr>
+              <th>Adjoining<br />Compartment<br />Designation</th>
+              <th>Area Required (sq. ft.)a</th>
+              <th>Area<br />Provided<br />(sq. ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <ol type="a">
+          <li>
+            Calculated at 6 sq. ft. per occupant of adjoining compartment.
+          </li>
+        </ol>
+
+        <h4>Ambulatory Care Facility Smoke Compartments: Section 422.3.2.</h4>
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="2">Compartment<br />Designation</th>
+              <th rowspan="2">Occupant Load</th>
+              <th colspan="3">Refuge Area Sizing</th>
+            </tr>
+            <tr>
+              <th>Adjoining<br />Compartment<br />Designation</th>
+              <th>Area Required (sq. ft.)a</th>
+              <th>Area<br />Provided<br />(sq. ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <ol type="a">
+          <li>
+            Calculated at 30 sq. ft. per occupant of adjoining compartment.
+          </li>
+        </ol>
+
+        <p>
+          <strong>Dead-End Corridors:</strong> [[Number] ft. maximum ≤ [20] [50]
+          ft. per Section 1018.4] [None]
+        </p>
+        <ul>
+          <li>Location: [Description]</li>
+        </ul>
+        <p class="instruction">
+          Instruction: Delete below if the project has no atrium or there is no
+          exit access travel distance through the atrium on a story other than
+          the level of exit discharge.
+        </p>
+        <p>
+          <strong
+            >Maximum Travel Distance through Atrium Not on Level of Exit
+            Discharge:</strong
+          >
+          [Number] ft. ≤ 200 ft. per Section 404.9.3
+        </p>
+        <p class="instruction">
+          Instruction: Retain below if building includes Group R-2 or R-3
+          occupancies. If emergency escape and rescue openings are not required,
+          retain the option in the paragraph below and delete the table.
+        </p>
+        <p>
+          <strong>Emergency Escape and Rescue Openings</strong>: Section
+          1030.[Not required; each story is provided with two exits or access to
+          two exits.]
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Door / Window Designation</th>
+              <th>Story or Stories Located</th>
+              <th>Clear Opening Area (sq. ft.)</th>
+              <th>Clear Height (in.)</th>
+              <th>Clear Width (in.)</th>
+              <th>Sill Height (in.)</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h4>Accessible Means of Egress:</h4>
+        <ul>
+          <li>
+            Required Accessible Means of Egress: Section 1009.2.
+            <ul>
+              <li>Stairways:[Location]</li>
+              <li>Elevators:[Location]</li>
+            </ul>
+          </li>
+          <li>
+            Areas of Refuge:
+            <ul>
+              <li>
+                Stairways: Section 1009.3
+                <ul>
+                  <li>[; provided within stairway enclosures]</li>
+                  <li>
+                    [; provided in separate areas of refuge adjacent to
+                    stairways per Section 1009.6]
+                  </li>
+                  <li>
+                    [; not required per Exception 5 for sprinkler system
+                    installed throughout]
+                  </li>
+                  <li>
+                    [; not required at open parking garage per Exception 6]
+                  </li>
+                  <li>
+                    [; not required for smoke-protected assembly seating per
+                    Exception 7]
+                  </li>
+                  <li>
+                    [; not required for Group R-2 occupancies per Exception 8]
+                  </li>
+                  <li>
+                    [; not required for the stairways accessed from a refuge
+                    area in conjunction with a horizontal exit per Exception 9]
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Elevators: Section 1009.4
+                <ul>
+                  <li>
+                    [; not required since elevator is not considered an
+                    accessible means of egress]
+                  </li>
+                  <li>
+                    [; not required at open parking garage per Exception 1]
+                  </li>
+                  <li>
+                    [; not required per Exception 2 for sprinkler system
+                    installed throughout]
+                  </li>
+                  <li>
+                    [; not required since elevator is not located within a shaft
+                    per Exception 3]
+                  </li>
+                  <li>
+                    [; not required for smoke-protected assembly seating per
+                    Exception 4]
+                  </li>
+                  <li>
+                    [; not required for elevator accessed from a refuge area in
+                    conjunction with a horizontal exit per Exception 5]
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Size: Section 1009.6.3.
+                <p class="instruction">
+                  Instruction: Copy and paste the paragraph below for each
+                  story. Round the raw number up to the next whole number.
+                </p>
+                <ul>
+                  <li>
+                    [Story]:[Number] occupants / 200 = [Raw Number] = [Rounded
+                    Number] wheelchair spaces ≤ [Number] wheelchair spaces
+                    provided
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            Exterior Areas for Assisted Rescue: Section 1009.7.
+            <ul>
+              <li>Location: [Location Description]</li>
+            </ul>
+          </li>
+          <li>
+            Size: [Number] occupants / 200 = [Raw Number] = [Rounded Number]
+            wheelchair spaces ≤ [Number] wheelchair spaces provided
+            <ul>
+              <li>
+                Exterior Open Area Percentage:[Number] sq. ft. open area /
+                [Number] sq. ft. total exterior area=[Number] ≥ 0.50
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="plumbing_fixtures">
+      <div>
+        <h2>PLUMBING FIXTURES</h2>
+        <p class="instruction">
+          Instruction: For the tables below, add rows for each occupancy group
+          in the building.
+        </p>
+
+        <h3>Calculations:</h3>
+        <table>
+          <thead>
+            <tr>
+              <th colspan="5">Water Closets—Based on Occupant Load</th>
+            </tr>
+            <tr>
+              <th rowspan="2">Occupancy Group</th>
+              <th rowspan="2">Number of Occupants</th>
+              <th rowspan="2">Ratio (IBC Table 2902.1)</th>
+              <th colspan="2">Raw Fixture Count (Not Rounded)</th>
+            </tr>
+            <tr>
+              <th>Male</th>
+              <th>Female</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2"></td>
+              <th scope="row">Male</th>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">Female</th>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td colspan="2" rowspan="2"></td>
+              <th scope="row">Raw Totals</th>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">Rounded Totals</th>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <table>
+          <thead>
+            <tr>
+              <th colspan="4">
+                Unassigned Water Closets—Based on [Dwelling Units] [, Sleeping
+                Units] [, Rooms] [, or Cells]
+              </th>
+            </tr>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Number</th>
+              <th>Ratio (IBC Table 2902.1)</th>
+              <th>Fixture Count</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">I-2</th>
+              <td>[Number] Rooms</td>
+              <td>1 per Room</td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">I-3</th>
+              <td>[Number] Cells</td>
+              <td>1 per Cell</td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">R-1</th>
+              <td>[Number] Sleeping Units</td>
+              <td>1 per Sleeping Unit</td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">R-2 Apartments</th>
+              <td>[Number] Dwelling Units</td>
+              <td>1 per Dwelling Unit</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Total Number of Water Closets:</p>
+        <ul>
+          <li>Male: [Number]</li>
+          <li>Female: [Number]</li>
+          <li>Unassigned: [Number]</li>
+        </ul>
+
+        <table>
+          <thead>
+            <tr>
+              <th colspan="5">Lavatories—Based on Occupant Load</th>
+            </tr>
+            <tr>
+              <th rowspan="2">Occupancy Group</th>
+              <th rowspan="2">Number of Occupants</th>
+              <th rowspan="2">Ratio (IBC Table 2902.1)</th>
+              <th colspan="2">Raw Fixture Count (Not Rounded)</th>
+            </tr>
+            <tr>
+              <th>Male</th>
+              <th>Female</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2"></td>
+              <th scope="row">Male</th>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">Female</th>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td colspan="2" rowspan="2"></td>
+              <th scope="row">Raw Totals</th>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">Rounded Totals</th>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <table>
+          <thead>
+            <tr>
+              <th colspan="4">
+                Unassigned Lavatories—Based on [Dwelling Units] [, Sleeping
+                Units] [, Rooms] [, or Cells]
+              </th>
+            </tr>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Number</th>
+              <th>Ratio (IBC Table 2902.1)</th>
+              <th>Fixture Count</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">I-2</th>
+              <td>[Number] Rooms</td>
+              <td>1 per Room</td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">I-3</th>
+              <td>[Number] Cells</td>
+              <td>1 per Cell</td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">R-1</th>
+              <td>[Number] Sleeping Units</td>
+              <td>1 per Sleeping Unit</td>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">R-2 Apartments</th>
+              <td>[Number] Dwelling Units</td>
+              <td>1 per Dwelling Unit</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Total Number of Lavatories Required:</p>
+        <ul>
+          <li>Male: [Number]</li>
+          <li>Female: [Number]</li>
+          <li>Unassigned: [Number]</li>
+        </ul>
+
+        <table>
+          <thead>
+            <tr>
+              <th colspan="4">Drinking Fountains</th>
+            </tr>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Number of Occupants</th>
+              <th>Ratio (IBC Table 2902.1)</th>
+              <th>Raw Fixture Count (Not Rounded)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td colspan="2" rowspan="2"></td>
+              <th scope="row">Raw Totals</th>
+              <td></td>
+            </tr>
+            <tr>
+              <th scope="row">Rounded Totals</th>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Total Number of Drinking Fountains Required: [Number]</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th colspan="4">Bathtubs/Showers</th>
+            </tr>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Quantity</th>
+              <th>Ratio (IBC Table 2902.1)</th>
+              <th>Raw Fixture Count (Not Rounded)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Total Number of Bathtubs/Showers Required: [Number]</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th colspan="4">Clothes Washer Connections</th>
+            </tr>
+            <tr>
+              <th>Occupancy Group</th>
+              <th>Quantity</th>
+              <th>Ratio (IBC Table 2902.1)</th>
+              <th>Raw Fixture Count (Not Rounded)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>R-2 Apartments</td>
+              <td></td>
+              <td>1 per 20 Apartments</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Total Number of Clothes Washer Connections Required: [Number]</p>
+        <p class="instruction">
+          Instruction: Delete below if project has no dwelling units.
+        </p>
+
+        <p><strong>Kitchen Sinks: </strong>One sink per dwelling unit.</p>
+        <p>
+          <strong>Service Sinks: </strong>Each area to have access to one
+          service sink.
+        </p>
+        <p>
+          <strong>Family or Assisted-Use Toilet Facilities:</strong> Section
+          1109.2.1.
+        </p>
+        <ul>
+          <li>
+            Number of Water Closets for Assembly and Mercantile Occupancies:
+            [Number] water closets
+            <ul>
+              <li>
+                [ &lt; 6; therefore, a family or assisted-use toilet facility is
+                not required]
+              </li>
+              <li>
+                [ &GreaterEqual; 6; therefore, one family or assisted-use toilet
+                is required]
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3>Compliance:</h3>
+
+        <h4>Plumbing Fixtures in Restrooms</h4>
+
+        <table>
+          <thead>
+            <tr>
+              <th rowspan="3">Restroom Room No.</th>
+              <th rowspan="3">Story</th>
+              <th rowspan="3">Longest Path of Travel (ft.)</th>
+              <th colspan="6">Water Closets</th>
+              <th colspan="2">Lavatories</th>
+            </tr>
+            <tr>
+              <th rowspan="2">Required</th>
+              <th rowspan="2">Provided</th>
+              <th colspan="2">Urinal Substitutions Provided</th>
+              <th rowspan="2">Quantity Accessible</th>
+              <th rowspan="2">Quantity Ambulatory</th>
+              <th rowspan="2">Required</th>
+              <th rowspan="2">Provided</th>
+            </tr>
+            <tr>
+              <th>Required</th>
+              <th>% of Required</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <table>
+          <thead>
+            <tr>
+              <th colspan="9">
+                Plumbing Fixtures in [Dwelling Units] [, Sleeping Units] [,
+                Rooms] [, or Cells]
+              </th>
+            </tr>
+            <tr>
+              <th rowspan="2">Room Description</th>
+              <th colspan="2">Water Closets</th>
+              <th colspan="2">Lavatories</th>
+              <th colspan="2">Bathtubs/Showers</th>
+              <th colspan="2">Kitchen Sinks</th>
+            </tr>
+            <tr>
+              <th>Required</th>
+              <th>Provided</th>
+              <th>Required</th>
+              <th>Provided</th>
+              <th>Required</th>
+              <th>Provided</th>
+              <th>Required</th>
+              <th>Provided</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <table>
+          <thead>
+            <tr>
+              <th colspan="2">Clothes Washer Connections</th>
+            </tr>
+            <tr>
+              <th>Required</th>
+              <th>Provided</th>
+            </tr>
+            <tr>
+              <th>Location</th>
+              <th>Quantity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+        <table>
+          <thead>
+            <tr>
+              <th colspan="4">Drinking Fountains</th>
+            </tr>
+            <tr>
+              <th colspan="2">Required</th>
+              <th colspan="2">Provided</th>
+            </tr>
+            <tr>
+              <th>Location</th>
+              <th>Quantity</th>
+              <th>Story</th>
+              <th>Longest Path of Travel (ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>Service Sinks: [1] [Insert Number] located in [Insert Location].</p>
+      </div>
+    </div>
+
+    <div id="fire_protection_systems">
+      <head>
+        <meta charset="utf-8" />
+        <title>Building Code Analysis Report</title>
+        <link rel="stylesheet" href="../styles.css" />
+      </head>
+      <div>
+        <h2>FIRE PROTECTION SYSTEMS</h2>
+
+        <h3>Hazard Classifications:</h3>
+        <ul>
+          <li>
+            Light (Low) Hazard Occupancies: [Insert Space] [Not Applicable]
+          </li>
+          <li>
+            Ordinary (Moderate) Hazard Occupancies: [Insert Space] [Not
+            Applicable]
+          </li>
+          <li>
+            Extra (High) Hazard Occupancies: [Insert Space] [Not Applicable]
+          </li>
+        </ul>
+
+        <h3>Fire Extinguishers</h3>
+
+        <h4>Class A Fire Hazard</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Hazard Classification</th>
+              <th>Area Covered</th>
+              <th>Floor Area (sq. ft.)</th>
+              <th>Floor Area per Unit of A (sq. ft.)</th>
+              <th>Extinguishers Provided – Quantity</th>
+              <th>Extinguishers Provided – Rating</th>
+              <th>Total Units of A Provided</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[Light (Low)]</td>
+              <td></td>
+              <td></td>
+              <td>[3,000]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>[Ordinary (Moderate)]</td>
+              <td></td>
+              <td></td>
+              <td>[1,500]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>[Extra (High)]</td>
+              <td></td>
+              <td></td>
+              <td>[1,000]</td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h4>Class B Fire Hazard</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Area Covered</th>
+              <th>Hazard Classification</th>
+              <th>Minimum Extinguisher Rating</th>
+              <th>Max. Travel Distance (ft.)</th>
+              <th>Actual Travel Distance (ft.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td>[Light (Low)]</td>
+              <td>[5-B] [10-B]</td>
+              <td>[30]</td>
+              <td>[Number]</td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>[Ordinary (Moderate)]</td>
+              <td>[20-B] [40-B]</td>
+              <td>[50]</td>
+              <td>[Number]</td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>[Extra (High)]</td>
+              <td>[80-B]</td>
+              <td>[50]</td>
+              <td>[Number]</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Delete below if project has no commercial kitchens.
+        </p>
+
+        <h4>Class K Fire Hazard (IFC Section 904.12.5)</h4>
+        <table>
+          <thead>
+            <tr>
+              <th>Area Covered</th>
+              <th>Solid Fuel Cooking Appliances</th>
+              <th>Fryers (One 1.5 gal. / Four Fryers)</th>
+              <th>Size</th>
+              <th>Quantity</th>
+              <th>Number of Fryers</th>
+              <th>Qty. Extinguishers Required</th>
+              <th>Qty. Extinguishers Provided</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td>[1.5-gallon] [2.5-gallon]</td>
+              <td></td>
+              <td>[2] [1]</td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="instruction">
+          Retain applicable paragraphs below and provide sheet location(s) where
+          design information is located.
+        </p>
+
+        <p>
+          <strong>Automatic Sprinkler System Design:</strong>
+          See Sheet &lt;Insert sheet number&gt;
+        </p>
+        <p>
+          <strong
+            >Alternative Automatic Fire-Extinguishing System Design:</strong
+          >
+          See Sheet &lt;Insert sheet number&gt;
+        </p>
+        <p>
+          <strong>Standpipe System Design:</strong>
+          See Sheet &lt;Insert sheet number&gt;
+        </p>
+        <p>
+          <strong>Fire Alarm and Detection System Design:</strong>
+          See Sheet &lt;Insert sheet number&gt;
+        </p>
+        <p>
+          <strong>Smoke Control System Design:</strong>
+          See Sheet &lt;Insert sheet number&gt;
+        </p>
+        <p>
+          <strong
+            >Smoke and Heat Removal Design – Mechanical Smoke Removal System
+            Design:</strong
+          >
+          See Sheet &lt;Insert sheet number&gt;
+        </p>
+
+        <p class="instruction">
+          Retain “sprinklered” option if building is sprinklered per NFPA 13.
+          Use the “nonsprinklered” option for all other fire-extinguishing
+          systems.
+        </p>
+
+        <p>
+          <strong>Smoke and Heat Vent Design:</strong>
+          Calculations for a [sprinklered] [nonsprinklered] building per Section
+          910.3.3.
+        </p>
+
+        <p class="instruction">
+          Retain Equation 9-4 if “sprinklered” option is retained in paragraph
+          above. Retain Equation 9-5 if “nonsprinklered” option is retained in
+          paragraph above.
+        </p>
+
+        <pre>Equation 9-4: AVR = V / 9,000</pre>
+        <pre>Equation 9-5: AVR = AFA / 50</pre>
+
+        <p class="instruction">
+          Copy and paste paragraph and subparagraphs below for each area that
+          requires venting.
+        </p>
+
+        <h4>Vented Area – Sprinklered Building (Equation 9-4)</h4>
+        <p>[Vented Area Description]:</p>
+        <ul>
+          <li>V = [Volume] cu. ft.</li>
+          <li>AVR = [Volume] cu. ft. ∕ 9,000</li>
+          <li>
+            AVR = [Area] sq. ft. required ≤ [Area] sq. ft. of vented area
+            provided
+          </li>
+        </ul>
+
+        <h4>Vented Area – Nonsprinklered Building (Equation 9-5)</h4>
+        <p>[Vented Area Description]:</p>
+        <ul>
+          <li>AFA = [Area] sq. ft.</li>
+          <li>AVR = [Area] sq. ft. ∕ 50</li>
+          <li>
+            AVR = [Area] sq. ft. required ≤ [Area] sq. ft. of vented area
+            provided
+          </li>
+        </ul>
+
+        <h4>Stage Ventilation Design</h4>
+        <p>
+          <strong>Stage Ventilation Design:</strong>
+          Ventilation provided via [roof vents] [smoke control] per Section
+          410.3.7.
+        </p>
+        <ul>
+          <li>Stage Area: [Area] sq. ft.</li>
+          <li>Stage Height: [Height] ft.</li>
+          <li>
+            Smoke Control System Design: See Sheet &lt;Insert sheet number&gt;
+          </li>
+        </ul>
+
+        <h4>Roof Vents</h4>
+        <p>
+          <strong>Roof Vents:</strong>
+          5% of Stage Area per Section 410.3.7.1.
+        </p>
+        <ul>
+          <li>
+            0.05 × [Stage Area] sq. ft. = [Area] sq. ft. required ≤ [Area] sq.
+            ft. of vented area provided
+          </li>
+        </ul>
+
+        <h4>High-Rise Building Smoke Removal (Section 403.4.7)</h4>
+        <p>
+          <strong>High-Rise Building Smoke Removal:</strong>
+          Provided by the following:
+        </p>
+        <ul>
+          <li>
+            Operable [Windows] [Panels]: Shown on Sheet &lt;Insert sheet
+            number&gt;
+          </li>
+          <li>Building Perimeter = [Number] ft.</li>
+          <li>
+            Vent Area per Story = (Building Perimeter ∕ 50 ft.) × 40 sq. ft.
+            <br />
+            Vent Area per Story = ([Number] ft. ∕ 50 ft.) × 40 sq. ft. =
+            [Number] sq. ft. ≤ [Number] sq. ft. vent area provided
+          </li>
+          <li>
+            Mechanical Air Handling: See Sheet &lt;Insert sheet number&gt;
+          </li>
+          <li>
+            Other Approved Method: [Describe method]. [See Sheet &lt;Insert
+            sheet number&gt;]
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="accessibility">
+      <div>
+        <h2>ACCESSIBILITY</h2>
+        <p class="instruction">
+          Instruction: Retain only those accessibility requirements that are
+          applicable to the project. Not all accessibility requirements are
+          listed below. Review the IBC, ANSI A117.1, and ADA standards for any
+          other accessibility requirements applicable to the project and include
+          within this section. Retain all options in the paragraph below for
+          Groups I-1 and R-1. Retain the first option only for Groups R-2, R-3,
+          and R-4. Retain the last option only for all other occupancy groups.
+        </p>
+        <p>
+          <strong>Parking and Passenger Loading Facilities:</strong> [Section
+          1106.2] [and] [Table 1106.1].
+        </p>
+        <ul>
+          <li>
+            Total Number of Parking Spaces:
+            <ul>
+              <li>[Number] spaces</li>
+            </ul>
+          </li>
+          <li>
+            Number of Accessible Parking Spaces Required:
+            <ul>
+              <li>[Number] spaces ≤ [Number] spaces provided</li>
+            </ul>
+          </li>
+          <li>
+            Van-Accessible Spaces Required: Section 1106.5.
+            <ul>
+              <li>
+                [Number] accessible spaces provided × 1/6 = [Number], rounded up
+                to [Number] van-accessible spaces≤ [Number] spaces provided
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <p class="instruction">
+          Instruction: Delete subsection below if project does not include
+          dwelling or sleeping units.
+        </p>
+        <p><strong>[Dwelling] [and] [Sleeping] Units:</strong></p>
+        <ul>
+          <li>
+            Group I-1, Condition [1][2]: Section 1107.5.1.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                <ul>
+                  <li>[Number] units</li>
+                </ul>
+              </li>
+              <li>
+                Accessible Units Required:
+                <ul>
+                  <li>
+                    [0.04][0.10]×[Number] Total Number of Units = [Number] =
+                    [Rounded number] units ≤ [Number] units provided
+                  </li>
+                  <li>
+                    Accessible Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All remaining units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group I-2, Nursing Homes:</strong> Section 1107.5.2.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                <ul>
+                  <li>[Number] units</li>
+                </ul>
+              </li>
+
+              <li>
+                Accessible Units Required:
+                <ul>
+                  <li>0.50 × [Number]</li>
+                  <li>
+                    Total Number of Units = [Number] = [Rounded number] units ≤
+                    [Number] units provided
+                  </li>
+                  <li>
+                    Accessible Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All remaining units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group I-2, Hospitals:</strong> Section 1107.5.3.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                [Number] units
+              </li>
+              <li>
+                Accessible Units Required:
+                <ul>
+                  <li>0.10 × [Number]</li>
+                  <li>
+                    Total Number of Units = [Number] = [Rounded number] units ≤
+                    [Number] units provided
+                  </li>
+                  <li>
+                    Accessible Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All remaining units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group I-2, Rehabilitation Facilities:</strong> Section
+            1107.5.4.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units] used for
+                treatment of conditions affecting mobility: [Number] units
+              </li>
+              <li>All units are Accessible Units.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group I-3:</strong> Section 1107.5.5.
+            <ul>
+              <li>Total number of Sleeping Units: [Number] units</li>
+              <li>
+                Accessible Units Required:
+                <ul>
+                  <li>0.03 × [Number]</li>
+                  <li>
+                    Total Number of Units = [Number] = [Rounded number] units ≤
+                    [Number] units provided
+                  </li>
+                  <li>
+                    Accessible Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Special holding/housing cells or rooms:
+                <ul>
+                  <li>One accessible unit for each type.</li>
+                  <li>
+                    Accessible Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group R-1:</strong> Section 1107.6.1.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                [Number] units
+              </li>
+              <li>
+                Accessible Units Required:
+                <ul>
+                  <li>
+                    [Number] units per Table 1107.6.1.1 ≤ [Number] units
+                    provided
+                  </li>
+                  <li>
+                    Accessible Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All remaining units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group R-2, Live/Work Units:</strong> Section 1107.6.2.1.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                [Number] units
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong
+              >Group R-2, [Apartment Houses] [Monasteries] [Convents]:</strong
+            >
+            Section 1107.6.2.2.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                [Number] units
+              </li>
+              <li>
+                Type A Units Required:
+                <ul>
+                  <li>0.02 × [Number]</li>
+                  <li>
+                    Total Number of Units = [Number] = &lt;Rounded number&gt;
+                    units
+                  </li>
+                  <li>
+                    Number of Type A Units Provided:
+                    <ul>
+                      <li>
+                        [Number] units [, reduced per Section 1107.7.1] [,
+                        reduced per Section 1107.7.2] [, reduced per Section
+                        1107.7.3] [, reduced per Section 1107.7.4] [, reduced
+                        per Section 1107.7.5].
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    Type A Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All remaining units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group R-3:</strong> Section 1107.6.3.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                [Number] units
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Group R-4, Condition [1] [2]:</strong> Section 1107.6.4.
+            <ul>
+              <li>
+                Total number of [Dwelling Units] [and] [Sleeping Units]:
+                [Number] units
+              </li>
+              <li>
+                Accessible Units Required:
+                <ul>
+                  <li>[1 unit] [2 units]</li>
+                  <li>
+                    Accessible Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Type B Units Required:
+                <ul>
+                  <li>[All remaining units]</li>
+                  <li>[[Number] units per Section 1107.7.1]</li>
+                  <li>[[Number] units per Section 1107.7.2]</li>
+                  <li>[[Number] units per Section 1107.7.3]</li>
+                  <li>[[Number] units per Section 1107.7.4]</li>
+                  <li>[[Number] units per Section 1107.7.5].</li>
+                  <p class="instruction">
+                    Instruction: Retain paragraph below and provide locations
+                    for Type B units if all remaining units are not required to
+                    be Type B units per one of the options in the paragraph
+                    above.
+                  </p>
+                  <li>
+                    Type B Unit Locations:
+                    <ul>
+                      <li>[Unit Numbers]</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <p><strong>Accessible Assembly Seating:</strong></p>
+          <ul>
+            <li>
+              General Seating: Section 1108.2.2.1.
+              <ul>
+                <li>Number of Fixed Seats: [Number] seats</li>
+                <li>
+                  Required Wheelchair Spaces: [Number] spaces per Table
+                  1108.2.2.1
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              [Luxury Boxes] [Club Boxes] [and] [Suites]: Section 1108.2.2.2.
+
+              <ul>
+                <p class="instruction">
+                  Instruction: Copy and paste paragraph and subparagraphs below
+                  for each box or suite.
+                </p>
+                <li>
+                  [Box/Suite Location]:
+                  <ul>
+                    <li>Number of Fixed Seats: [Number] seats</li>
+                    <li>
+                      Required Wheelchair Spaces: [Number] spaces per Table
+                      1108.2.2.1
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              Other Boxes: Section 1108.2.2.3.
+              <ul>
+                <li>Number of Boxes: [Number] boxes</li>
+                <li>
+                  Number of Boxes Required to Have Wheelchair Spaces: 0.20 ×
+                  [Number] boxes = [Number] boxes ≤ [Number] boxes provided with
+                  wheelchair spaces
+                </li>
+                <li>
+                  Number of Fixed Seats: [Number] seats<br />
+                  Required Wheelchair Spaces: [Number] spaces per Table
+                  1108.2.2.1
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              Designated Aisle Seats: Section 1108.2.5.
+              <ul>
+                <li>Number of Aisle Seats: [Number] seats required</li>
+                <li>
+                  Designated Seats: 0.05 × [Number] aisle seats = [Number] seats
+                  ≤ [Number] designated aisle seats provided
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
